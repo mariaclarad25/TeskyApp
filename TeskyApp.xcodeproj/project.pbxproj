@@ -9,21 +9,25 @@
 /* Begin PBXBuildFile section */
 		B7F4B8B92E82D32B00D7D912 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8B82E82D32B00D7D912 /* AppDelegate.swift */; };
 		B7F4B8BB2E82D32B00D7D912 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8BA2E82D32B00D7D912 /* SceneDelegate.swift */; };
-		B7F4B8BD2E82D32B00D7D912 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8BC2E82D32B00D7D912 /* ViewController.swift */; };
-		B7F4B8C02E82D32B00D7D912 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B7F4B8BE2E82D32B00D7D912 /* Main.storyboard */; };
+		B7F4B8BD2E82D32B00D7D912 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8BC2E82D32B00D7D912 /* HomeViewController.swift */; };
 		B7F4B8C22E82D32E00D7D912 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B7F4B8C12E82D32E00D7D912 /* Assets.xcassets */; };
 		B7F4B8C52E82D32E00D7D912 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B7F4B8C32E82D32E00D7D912 /* LaunchScreen.storyboard */; };
+		B7F4B8CE2E82D84A00D7D912 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8CD2E82D84A00D7D912 /* Constants.swift */; };
+		B7F4B8D12E82DAA900D7D912 /* UIViewController+.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8D02E82DAA900D7D912 /* UIViewController+.swift */; };
+		B7F4B8D42E82E43A00D7D912 /* TasksViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8D32E82E43A00D7D912 /* TasksViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		B7F4B8B52E82D32B00D7D912 /* TeskyApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TeskyApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B7F4B8B82E82D32B00D7D912 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		B7F4B8BA2E82D32B00D7D912 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		B7F4B8BC2E82D32B00D7D912 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		B7F4B8BF2E82D32B00D7D912 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		B7F4B8BC2E82D32B00D7D912 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
 		B7F4B8C12E82D32E00D7D912 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B7F4B8C42E82D32E00D7D912 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		B7F4B8C62E82D32E00D7D912 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B7F4B8CD2E82D84A00D7D912 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		B7F4B8D02E82DAA900D7D912 /* UIViewController+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+.swift"; sourceTree = "<group>"; };
+		B7F4B8D32E82E43A00D7D912 /* TasksViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,15 +60,41 @@
 		B7F4B8B72E82D32B00D7D912 /* TeskyApp */ = {
 			isa = PBXGroup;
 			children = (
+				B7F4B8D22E82E35600D7D912 /* ViewControllers */,
+				B7F4B8CF2E82DA9000D7D912 /* Extensions */,
+				B7F4B8CC2E82D82E00D7D912 /* Utils */,
 				B7F4B8B82E82D32B00D7D912 /* AppDelegate.swift */,
 				B7F4B8BA2E82D32B00D7D912 /* SceneDelegate.swift */,
-				B7F4B8BC2E82D32B00D7D912 /* ViewController.swift */,
-				B7F4B8BE2E82D32B00D7D912 /* Main.storyboard */,
 				B7F4B8C12E82D32E00D7D912 /* Assets.xcassets */,
 				B7F4B8C32E82D32E00D7D912 /* LaunchScreen.storyboard */,
 				B7F4B8C62E82D32E00D7D912 /* Info.plist */,
 			);
 			path = TeskyApp;
+			sourceTree = "<group>";
+		};
+		B7F4B8CC2E82D82E00D7D912 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				B7F4B8CD2E82D84A00D7D912 /* Constants.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		B7F4B8CF2E82DA9000D7D912 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				B7F4B8D02E82DAA900D7D912 /* UIViewController+.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		B7F4B8D22E82E35600D7D912 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				B7F4B8BC2E82D32B00D7D912 /* HomeViewController.swift */,
+				B7F4B8D32E82E43A00D7D912 /* TasksViewController.swift */,
+			);
+			path = ViewControllers;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -127,7 +157,6 @@
 			files = (
 				B7F4B8C52E82D32E00D7D912 /* LaunchScreen.storyboard in Resources */,
 				B7F4B8C22E82D32E00D7D912 /* Assets.xcassets in Resources */,
-				B7F4B8C02E82D32B00D7D912 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -138,23 +167,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B7F4B8BD2E82D32B00D7D912 /* ViewController.swift in Sources */,
+				B7F4B8BD2E82D32B00D7D912 /* HomeViewController.swift in Sources */,
 				B7F4B8B92E82D32B00D7D912 /* AppDelegate.swift in Sources */,
+				B7F4B8D12E82DAA900D7D912 /* UIViewController+.swift in Sources */,
 				B7F4B8BB2E82D32B00D7D912 /* SceneDelegate.swift in Sources */,
+				B7F4B8CE2E82D84A00D7D912 /* Constants.swift in Sources */,
+				B7F4B8D42E82E43A00D7D912 /* TasksViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
-		B7F4B8BE2E82D32B00D7D912 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				B7F4B8BF2E82D32B00D7D912 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
 		B7F4B8C32E82D32E00D7D912 /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
@@ -297,7 +321,6 @@
 				INFOPLIST_FILE = TeskyApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -325,7 +348,6 @@
 				INFOPLIST_FILE = TeskyApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
