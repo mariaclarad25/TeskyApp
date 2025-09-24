@@ -7,7 +7,7 @@
 
 import Foundation
 
-enum AssestsConstants {
+enum AssetsConstants {
     static let homeIllustration = "illustration"
     static let tasksIllustration = "tasks-illustration"
     static let logo = "logo"

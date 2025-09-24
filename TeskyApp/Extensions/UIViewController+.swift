@@ -13,7 +13,7 @@ extension UIViewController {
         gradientBackground.frame = view.bounds
         gradientBackground.colors = [
             UIColor.white.cgColor,
-            UIColor(named: AssestsConstants.lilac)?.cgColor ?? UIColor.purple.cgColor
+            UIColor(named: AssetsConstants.lilac)?.cgColor ?? UIColor.purple.cgColor
         ]
         view.layer.insertSublayer(gradientBackground, at: 0)
     }

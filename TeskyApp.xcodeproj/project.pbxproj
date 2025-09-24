@@ -17,6 +17,7 @@
 		B7F4B8D42E82E43A00D7D912 /* TasksViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8D32E82E43A00D7D912 /* TasksViewController.swift */; };
 		B7F562F92E841399006BF099 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F562F82E841399006BF099 /* Task.swift */; };
 		B7F562FC2E8418AB006BF099 /* TasksTableViewHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F562FB2E8418AB006BF099 /* TasksTableViewHeader.swift */; };
+		B7F562FE2E842A71006BF099 /* AddTaskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F562FD2E842A71006BF099 /* AddTaskViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,6 +33,7 @@
 		B7F4B8D32E82E43A00D7D912 /* TasksViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksViewController.swift; sourceTree = "<group>"; };
 		B7F562F82E841399006BF099 /* Task.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
 		B7F562FB2E8418AB006BF099 /* TasksTableViewHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksTableViewHeader.swift; sourceTree = "<group>"; };
+		B7F562FD2E842A71006BF099 /* AddTaskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -99,6 +101,7 @@
 			children = (
 				B7F4B8BC2E82D32B00D7D912 /* HomeViewController.swift */,
 				B7F4B8D32E82E43A00D7D912 /* TasksViewController.swift */,
+				B7F562FD2E842A71006BF099 /* AddTaskViewController.swift */,
 			);
 			path = ViewControllers;
 			sourceTree = "<group>";
@@ -196,6 +199,7 @@
 				B7F4B8CE2E82D84A00D7D912 /* Constants.swift in Sources */,
 				B7F562F92E841399006BF099 /* Task.swift in Sources */,
 				B7F4B8D42E82E43A00D7D912 /* TasksViewController.swift in Sources */,
+				B7F562FE2E842A71006BF099 /* AddTaskViewController.swift in Sources */,
 				B7F562FC2E8418AB006BF099 /* TasksTableViewHeader.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

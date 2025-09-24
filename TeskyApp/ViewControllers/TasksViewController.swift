@@ -17,12 +17,13 @@ class TasksViewController: UIViewController {
         tableView.dataSource =  self
         tableView.layer.cornerRadius = 24.0
         let header = TasksTableViewHeader(frame: .init(x: 0, y: 0, width: UIScreen.main.bounds.width, height: 64.0))
+        header.delegate = self
         tableView.tableHeaderView = header
         return tableView
     }()
     
     private lazy var taskIllustrationImageView: UIImageView = {
-        let imageView = UIImageView(image: UIImage(named: AssestsConstants.tasksIllustration))
+        let imageView = UIImageView(image: UIImage(named: AssetsConstants.tasksIllustration))
         imageView.translatesAutoresizingMaskIntoConstraints = false
         imageView.contentMode = .scaleAspectFit
         return imageView
@@ -69,7 +70,18 @@ extension TasksViewController: UITableViewDelegate, UITableViewDataSource {
         content.text = tasks[indexPath.row].title
         content.secondaryText = tasks[indexPath.row].description ?? ""
         cell.contentConfiguration = content
+        cell.accessoryView = createTaskCheckmarkButton()
         return cell
+    }
+    
+    private func createTaskCheckmarkButton() -> UIButton {
+        let completeButton = UIButton()
+        let symbolName = "checkmark.circle"
+        let configuration = UIImage.SymbolConfiguration(pointSize: 24.0)
+        let image = UIImage(systemName: symbolName, withConfiguration: configuration)
+        completeButton.setImage(image, for: .normal)
+        completeButton.frame = .init(x: 0, y: 0, width: 24, height: 24)
+        return completeButton
     }
     
     func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
@@ -78,5 +90,18 @@ extension TasksViewController: UITableViewDelegate, UITableViewDataSource {
     
     func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         tableView.deselectRow(at: indexPath, animated: true)
+    }
+    
+    func tableView(_ tableView: UITableView, commit editingStyle: UITableViewCell.EditingStyle, forRowAt indexPath: IndexPath) {
+        if editingStyle == .delete {
+            print ("Botão de remover")
+        }
+    }
+}
+
+extension TasksViewController: TasksTableViewHeaderDelegate {
+    func didTapAskButton() {
+        let addTaskVC = AddTaskViewController()
+        navigationController?.present(addTaskVC, animated: true)
     }
 }

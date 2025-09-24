@@ -10,14 +10,14 @@ import UIKit
 class HomeViewController: UIViewController {
     
     private lazy var logoImageView: UIImageView = {
-        let imageView = UIImageView(image: UIImage(named: AssestsConstants.logo))
+        let imageView = UIImageView(image: UIImage(named: AssetsConstants.logo))
         imageView.translatesAutoresizingMaskIntoConstraints = false
         imageView.contentMode = .scaleAspectFit
         return imageView
     }()
     
     private lazy var mainIllustrationImageView: UIImageView = {
-        let imageView = UIImageView(image: UIImage(named: AssestsConstants.homeIllustration))
+        let imageView = UIImageView(image: UIImage(named: AssetsConstants.homeIllustration))
         imageView.translatesAutoresizingMaskIntoConstraints = false
         imageView.contentMode = .scaleAspectFit
         return imageView
@@ -27,7 +27,7 @@ class HomeViewController: UIViewController {
         let label = UILabel()
         label.translatesAutoresizingMaskIntoConstraints = false
         label.text = "Prepare-se para conquistar o dia, uma lista de cada vez."
-        label.textColor = UIColor(named: AssestsConstants.darkPurple)
+        label.textColor = UIColor(named: AssetsConstants.darkPurple)
         label.textAlignment = .center
         label.font = .systemFont(ofSize: 24.0, weight: .semibold)
         label.numberOfLines = 0
@@ -39,7 +39,7 @@ class HomeViewController: UIViewController {
         button.translatesAutoresizingMaskIntoConstraints = false
         button.setTitle("Vamos começar!", for: .normal)
         button.titleLabel?.font = .systemFont(ofSize: 20.0, weight: .semibold)
-        button.backgroundColor = UIColor(named: AssestsConstants.darkPurple)
+        button.backgroundColor = UIColor(named: AssetsConstants.darkPurple)
         button.layer.cornerRadius = 24.0
         button.setTitleColor(.white, for: .normal)
         button.addTarget(self, action: #selector(didTapGetStartedButton), for: .touchUpInside)
