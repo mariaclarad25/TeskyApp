@@ -9,6 +9,8 @@ import UIKit
 
 class AddTaskViewController: UIViewController {
     
+    weak var delegate: TaskDelegate?
+    
     private lazy var addNewTaskLabel: UILabel = {
         let label = UILabel()
         label.translatesAutoresizingMaskIntoConstraints = false
@@ -105,5 +107,15 @@ class AddTaskViewController: UIViewController {
     }
     
     @objc private func saveTask() {
+        guard let title = titleTextField.text, !title.isEmpty else {
+            print("Precisa de um título")
+            return
+        }
+        
+        let newTask = Task(title: title, description: descriptionTextField.text)
+                
+        delegate?.didAddTask(newTask: newTask)
+        
+        dismiss(animated: true)
     }
 }

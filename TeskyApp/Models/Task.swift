@@ -12,9 +12,3 @@ struct Task {
     var description: String?
     var isCompleted: Bool = false
 }
-
-var tasks: [Task] = [
-    Task(title: "Trablahar"),
-    Task(title: "Estudar Swift", description: "MVVM"),
-    Task(title: "Fazer trabalho da faculdade")
-]

@@ -18,6 +18,7 @@
 		B7F562F92E841399006BF099 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F562F82E841399006BF099 /* Task.swift */; };
 		B7F562FC2E8418AB006BF099 /* TasksTableViewHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F562FB2E8418AB006BF099 /* TasksTableViewHeader.swift */; };
 		B7F562FE2E842A71006BF099 /* AddTaskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F562FD2E842A71006BF099 /* AddTaskViewController.swift */; };
+		B7F563012E843D38006BF099 /* TaskRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F563002E843D38006BF099 /* TaskRepository.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -34,6 +35,7 @@
 		B7F562F82E841399006BF099 /* Task.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
 		B7F562FB2E8418AB006BF099 /* TasksTableViewHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksTableViewHeader.swift; sourceTree = "<group>"; };
 		B7F562FD2E842A71006BF099 /* AddTaskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskViewController.swift; sourceTree = "<group>"; };
+		B7F563002E843D38006BF099 /* TaskRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRepository.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,6 +68,7 @@
 		B7F4B8B72E82D32B00D7D912 /* TeskyApp */ = {
 			isa = PBXGroup;
 			children = (
+				B7F562FF2E843D21006BF099 /* Repository */,
 				B7F562FA2E841876006BF099 /* Views */,
 				B7F562F72E841387006BF099 /* Models */,
 				B7F4B8D22E82E35600D7D912 /* ViewControllers */,
@@ -120,6 +123,14 @@
 				B7F562FB2E8418AB006BF099 /* TasksTableViewHeader.swift */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		B7F562FF2E843D21006BF099 /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				B7F563002E843D38006BF099 /* TaskRepository.swift */,
+			);
+			path = Repository;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -196,6 +207,7 @@
 				B7F4B8B92E82D32B00D7D912 /* AppDelegate.swift in Sources */,
 				B7F4B8D12E82DAA900D7D912 /* UIViewController+.swift in Sources */,
 				B7F4B8BB2E82D32B00D7D912 /* SceneDelegate.swift in Sources */,
+				B7F563012E843D38006BF099 /* TaskRepository.swift in Sources */,
 				B7F4B8CE2E82D84A00D7D912 /* Constants.swift in Sources */,
 				B7F562F92E841399006BF099 /* Task.swift in Sources */,
 				B7F4B8D42E82E43A00D7D912 /* TasksViewController.swift in Sources */,

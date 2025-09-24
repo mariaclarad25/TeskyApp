@@ -7,7 +7,13 @@
 
 import UIKit
 
+protocol TaskDelegate: AnyObject{
+    func didAddTask(newTask: Task)
+}
+
 class TasksViewController: UIViewController {
+    
+    private var taskRepository: TaskRepository
     
     private lazy var tasksTableView: UITableView = {
         let tableView = UITableView()
@@ -28,7 +34,16 @@ class TasksViewController: UIViewController {
         imageView.contentMode = .scaleAspectFit
         return imageView
     }()
-
+    
+    init(taskRepository: TaskRepository = TaskRepository()) {
+        self.taskRepository = taskRepository
+        super.init(nibName: nil, bundle: nil)
+    }
+    
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         setupNavigationBar()
@@ -57,26 +72,38 @@ class TasksViewController: UIViewController {
             tasksTableView.bottomAnchor.constraint(equalTo: view.bottomAnchor)
         ])
     }
+    
+    @objc func didTapCompleteTaskButton(_ sender: UIButton) {
+        guard let cell = sender.superview as? UITableViewCell else {
+            return
+        }
+        guard let indexPath = tasksTableView.indexPath(for: cell) else {
+            return
+        }
+        taskRepository.completeTask(at: indexPath.row)
+        tasksTableView.reloadRows(at: [indexPath], with: .automatic)
+    }
 }
 
 extension TasksViewController: UITableViewDelegate, UITableViewDataSource {
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
-        return tasks.count
+        return taskRepository.tasks.count
     }
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let cell = UITableViewCell()
         var content = cell.defaultContentConfiguration()
-        content.text = tasks[indexPath.row].title
-        content.secondaryText = tasks[indexPath.row].description ?? ""
+        content.text = taskRepository.tasks[indexPath.row].title
+        content.secondaryText = taskRepository.tasks[indexPath.row].description ?? ""
         cell.contentConfiguration = content
-        cell.accessoryView = createTaskCheckmarkButton()
+        cell.accessoryView = createTaskCheckmarkButton(task: taskRepository.tasks[indexPath.row])
         return cell
     }
     
-    private func createTaskCheckmarkButton() -> UIButton {
+    private func createTaskCheckmarkButton(task: Task) -> UIButton {
         let completeButton = UIButton()
-        let symbolName = "checkmark.circle"
+        completeButton.addTarget(self, action: #selector(didTapCompleteTaskButton), for: .touchUpInside)
+        let symbolName = task.isCompleted ? "checkmark.circle.fill" : "checkmark.circle"
         let configuration = UIImage.SymbolConfiguration(pointSize: 24.0)
         let image = UIImage(systemName: symbolName, withConfiguration: configuration)
         completeButton.setImage(image, for: .normal)
@@ -94,7 +121,8 @@ extension TasksViewController: UITableViewDelegate, UITableViewDataSource {
     
     func tableView(_ tableView: UITableView, commit editingStyle: UITableViewCell.EditingStyle, forRowAt indexPath: IndexPath) {
         if editingStyle == .delete {
-            print ("Botão de remover")
+            taskRepository.removeTask(at: indexPath.row)
+            tasksTableView.reloadData()
         }
     }
 }
@@ -102,6 +130,14 @@ extension TasksViewController: UITableViewDelegate, UITableViewDataSource {
 extension TasksViewController: TasksTableViewHeaderDelegate {
     func didTapAskButton() {
         let addTaskVC = AddTaskViewController()
+        addTaskVC.delegate = self
         navigationController?.present(addTaskVC, animated: true)
+    }
+}
+
+extension TasksViewController: TaskDelegate {
+    func didAddTask(newTask: Task) {
+        taskRepository.addTask(newTask: newTask)
+        tasksTableView.reloadData()
     }
 }
