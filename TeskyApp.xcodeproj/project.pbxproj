@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B7C2022B2E85660600B89060 /* UserDefaultsPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7C2022A2E85660600B89060 /* UserDefaultsPersistence.swift */; };
 		B7F4B8B92E82D32B00D7D912 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8B82E82D32B00D7D912 /* AppDelegate.swift */; };
 		B7F4B8BB2E82D32B00D7D912 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8BA2E82D32B00D7D912 /* SceneDelegate.swift */; };
 		B7F4B8BD2E82D32B00D7D912 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F4B8BC2E82D32B00D7D912 /* HomeViewController.swift */; };
@@ -22,6 +23,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		B7C2022A2E85660600B89060 /* UserDefaultsPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsPersistence.swift; sourceTree = "<group>"; };
 		B7F4B8B52E82D32B00D7D912 /* TeskyApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TeskyApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B7F4B8B82E82D32B00D7D912 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		B7F4B8BA2E82D32B00D7D912 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -49,6 +51,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		B7C202292E8565C900B89060 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				B7C2022A2E85660600B89060 /* UserDefaultsPersistence.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
 		B7F4B8AC2E82D32B00D7D912 = {
 			isa = PBXGroup;
 			children = (
@@ -68,6 +78,7 @@
 		B7F4B8B72E82D32B00D7D912 /* TeskyApp */ = {
 			isa = PBXGroup;
 			children = (
+				B7C202292E8565C900B89060 /* Persistence */,
 				B7F562FF2E843D21006BF099 /* Repository */,
 				B7F562FA2E841876006BF099 /* Views */,
 				B7F562F72E841387006BF099 /* Models */,
@@ -209,6 +220,7 @@
 				B7F4B8BB2E82D32B00D7D912 /* SceneDelegate.swift in Sources */,
 				B7F563012E843D38006BF099 /* TaskRepository.swift in Sources */,
 				B7F4B8CE2E82D84A00D7D912 /* Constants.swift in Sources */,
+				B7C2022B2E85660600B89060 /* UserDefaultsPersistence.swift in Sources */,
 				B7F562F92E841399006BF099 /* Task.swift in Sources */,
 				B7F4B8D42E82E43A00D7D912 /* TasksViewController.swift in Sources */,
 				B7F562FE2E842A71006BF099 /* AddTaskViewController.swift in Sources */,
